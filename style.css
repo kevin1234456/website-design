@@ -157,6 +157,9 @@
       flex-direction:column;
       align-items:center;
      }
+       #ics{
+        margin-left:20%;
+       }
      .itxt{
       position:relative;
       display:inline-block;
